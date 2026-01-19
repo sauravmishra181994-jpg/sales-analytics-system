@@ -1,0 +1,76 @@
+=======================================
+     SALES ANALYTICS REPORT
+=======================================
+Generated: 2026-01-16 20:12:15
+Records Processed: 80
+
+OVERALL SUMMARY
+----------------------------------------
+Total Revenue:      ₹3,578,094.00
+Total Transactions: 80
+Average Order Value:₹44,726.18
+Date Range:         2024-12-01 to 2024-12-30
+
+REGION-WISE PERFORMANCE
+----------------------------------------
+Region              Sales    % Total     Tx
+----------------------------------------
+North           1,346,375      37.6%     25
+South             896,796      25.1%     15
+West              856,852      23.9%     21
+East              465,674      13.0%     18
+                   12,397       0.3%      1
+
+TOP 5 PRODUCTS
+----------------------------------------
+1. Laptop,Premium                 Qty:  27 ₹2,069,871
+2. Monitor                        Qty:  30 ₹493,759
+3. Laptop                         Qty:   3 ₹184,329
+4. Webcam                         Qty:  45 ₹159,057
+5. Monitor,LED                    Qty:  12 ₹132,104
+
+TOP 5 CUSTOMERS
+----------------------------------------
+1. C004         ₹857,124 (3 orders)
+2. C017         ₹762,460 (1 orders)
+3. C010         ₹457,186 (3 orders)
+4. C024         ₹261,848 (3 orders)
+5. C008         ₹216,176 (5 orders)
+
+DAILY SALES TREND (sample)
+----------------------------------------
+2024-12-01 ₹123,969 3 tx 2 cust
+2024-12-02 ₹882,906 5 tx 5 cust
+2024-12-03 ₹61,851 5 tx 5 cust
+2024-12-05 ₹257 1 tx 1 cust
+2024-12-06 ₹64,942 2 tx 2 cust
+2024-12-07 ₹212,862 11 tx 8 cust
+2024-12-08 ₹70,383 3 tx 3 cust
+2024-12-09 ₹25,339 4 tx 4 cust
+... more days
+
+API ENRICHMENT SUMMARY
+----------------------------------------
+Enriched: 0 / 80 (0.0%)
+Failed:
+ - External Hard Drive
+ - External Hard Drive,1TB
+ - Headphones
+ - Keyboard
+ - Keyboard,Mechanical
+ - Laptop
+ - Laptop Charger
+ - Laptop Charger,65W
+ - Laptop,Premium
+ - Monitor
+ - Monitor,LED
+ - Mouse
+ - Mouse,Wireless
+ - USB Cable
+ - Webcam
+ - Webcam,HD
+ - Wireless Mouse
+ - Wireless Mouse,Gaming
+
+=======================================
+Report complete

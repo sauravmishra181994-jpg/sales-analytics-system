@@ -1,0 +1,14 @@
+# requirements for Sales Analytics System (Module 3)
+
+# Core Python standard libraries (no need to install, but listed for clarity)
+# datetime, os, sys, collections — already in Python
+
+# External packages used in the project
+requests>=2.28.0          # For fetching data from DummyJSON API
+pandas>=2.0.0             # Optional but highly recommended for easier data analysis/reporting
+numpy>=1.24.0             # Used implicitly by pandas, good for calculations
+
+# Development/testing tools 
+pytest>=7.0.0             # If you add unit tests later
+
+
